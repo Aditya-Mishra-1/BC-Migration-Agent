@@ -14,7 +14,7 @@ const dmMono = DM_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'BC Migration Risk Agent | Razor Technology',
+  title: 'BC Migration Risk Agent',
   description: 'AI-powered data health check tool for Microsoft Dynamics 365 Business Central migrations.',
 };
 

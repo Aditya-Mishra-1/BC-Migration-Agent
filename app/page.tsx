@@ -272,7 +272,6 @@ Return ONLY a valid JSON object — no markdown fences, no explanation text, no 
             </div>
             <div className="flex flex-col">
               <span className="font-bold text-lg leading-none tracking-tight">BCReadiness</span>
-              <span className="text-[10px] text-muted uppercase tracking-widest font-mono mt-0.5">by Razor Technology</span>
             </div>
           </div>
           

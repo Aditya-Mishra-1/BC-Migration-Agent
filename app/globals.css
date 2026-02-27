@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0a0c10;
+  --color-surface: #111318;
+  --color-primary: #1D6FD8;
+  --color-accent: #00AEEF;
+  --color-danger: #C0392B;
+  --color-warning: #E67E22;
+  --color-success: #1E8449;
+  --color-text: #e8eaf0;
+  --color-muted: #5a6070;
+  --color-border: #1e2430;
+  
+  --font-sans: var(--font-syne), sans-serif;
+  --font-mono: var(--font-dm-mono), monospace;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e2430;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2a3040;
+}
+
+/* Subtle dot-grid background on the main page */
+body {
+  background-color: #0a0c10;
+  background-image: radial-gradient(circle, #1e2430 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Fade the dot grid near the top and bottom so it blends smoothly */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    linear-gradient(to bottom, #0a0c10 0%, transparent 15%, transparent 85%, #0a0c10 100%);
+}

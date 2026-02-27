@@ -1,0 +1,5 @@
+{
+  "name": "BC Migration Risk Agent",
+  "description": "A data health check tool for Microsoft Dynamics 365 Business Central migrations. Upload legacy ERP data to get an instant AI-powered risk assessment and remediation checklist.",
+  "requestFramePermissions": []
+}
